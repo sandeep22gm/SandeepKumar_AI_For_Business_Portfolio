@@ -1,5 +1,6 @@
 Applied AI for Business and Technology <br>
 Sandeep Kumar <br>
+
 Reflection Section <br>
 
 Across the seven modules, I learned that a model is only as trustworthy as its preparation and evaluation. In Module 1, the housing project showed me that a single split can mislead, since a decision tree's ten cross-validation scores ranged from about $63,600 to $69,500, while a random forest's average error was about $46,900. Module 2 taught me that accuracy alone can mislead: a classifier that always predicts "not a 5" scores about 91% on MNIST, and pushing precision to 90% dropped recall to 48%. In Module 3, an unscaled LinearSVC never converged on the Wine data, but a scaled, tuned SVC reached 97.8% test accuracy. Module 4 showed that limiting tree depth and leaf count gave 86% accuracy on noisy data, and an ensemble of 1,000 small trees lifted accuracy to 87.3%. Module 5 showed that PCA does not automatically speed up training, making an SGD classifier about 5.5 times faster but a random forest about 3.7 times slower. In Module 6, I built perceptrons, MLPs, and Keras models, and my best MNIST model reached 97.7% test accuracy. Module 7 brought these ideas together in a spam classifier with 98.3% test accuracy, though its spam recall of 0.88 means about one spam message in eight still got through.
